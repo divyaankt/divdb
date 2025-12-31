@@ -1,0 +1,75 @@
+# Build directories
+build/
+cmake-build-*/
+dist/
+install/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+Makefile
+
+# vcpkg
+vcpkg_installed/
+vcpkg/
+
+# Compiled object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+tags
+.clangd/
+
+# Debugging
+*.dSYM/
+*.su
+*.gch
+*.pch
+core
+vgcore.*
+
+# Testing
+*.gcno
+*.gcda
+coverage.html
+.coverage
+htmlcov/
+
+# Dependencies
+*.a
+*.la
+*.lo
+
+# OS files
+.DS_Store
+Thumbs.db
+.directory
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.#*
